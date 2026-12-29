@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugin": [
+    "./plugins/sphinx-memory"
+  ],
+  "mcp": {
+    "servers": {
+      "sphinx-mcp": {
+        "type": "local",
+        "command": [
+          "python3",
+          "/absolute/path/to/sphinx-memory/app/mcp_server.py"
+        ],
+        "environment": {
+          "SPHINX_DSN": "postgresql://USER:PASSWORD@localhost:5432/sphinx",
+          "SPHINX_HOME": "/absolute/path/to/state-dir"
+        }
+      }
+    }
+  }
+}

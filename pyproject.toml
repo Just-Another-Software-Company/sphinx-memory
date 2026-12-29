@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sphinx-memory"
+version = "0.1.0"
+description = "Portable cross-session entity memory for AI agents — PostgreSQL entity graph, structured-English write path, OpenCode plugin + MCP server"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["memory", "entity-graph", "mcp", "opencode", "postgres"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Database",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = [
+    "psycopg>=3.1",
+]
+
+[project.urls]
+Homepage = "https://github.com/Just-Another-Software-Company/sphinx-memory"
+Repository = "https://github.com/Just-Another-Software-Company/sphinx-memory"
+Issues = "https://github.com/Just-Another-Software-Company/sphinx-memory/issues"
+
+[project.scripts]
+sphinx = "app.sphinx:main"
+sphinx-questionnaire = "app.questionnaire:main"
+sphinx-gate = "app.gate:main"
+
+[tool.setuptools]
+py-modules = ["app.sphinx", "app.gate", "app.mcp_server", "app.questionnaire"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

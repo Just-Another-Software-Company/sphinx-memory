@@ -1,0 +1,33 @@
+# sphinx-memory — example sentences (SYNTHETIC data only)
+#
+# One sentence per line; '#' starts a comment.
+# Import with:  python3 app/sphinx.py record-batch examples/sentences.txt
+#
+# Every line below follows the controlled grammar described in DESIGN.md.
+
+# --- controlled-vocabulary relations -----------------------------------------
+Alice works at Acme Corp.
+Bob lives in Springfield.
+app billing depends on app auth
+app gateway built with nodejs
+the operator manages project sphinx-memory
+the operator reports to Alice
+Alice is a member of concept platform-team
+
+# --- attributes ---------------------------------------------------------------
+Alice has email alice@example.com
+app billing has language python
+the operator has timezone Europe/Berlin
+
+# --- numeric + kinship ---------------------------------------------------------
+Alice is 45
+my child Alice is 14
+Bob is my spouse
+
+# --- confidence prefixes (operator / session / inferred tiers) -----------------
+definitely Alice likes concept chess
+probably Bob likes concept hiking
+maybe the operator likes concept jazz
+
+# --- as-of dating ---------------------------------------------------------------
+Alice works at Acme Corp as-of 2026-01-15
