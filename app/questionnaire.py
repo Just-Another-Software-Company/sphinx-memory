@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""sphinx-memory questionnaire — seed intake walk.
+"""JAAM questionnaire — seed intake walk.
 
 Interactive walk over 7 sections; every answer becomes a structured
 sentence recorded with scope=global, confidence=operator (the operator

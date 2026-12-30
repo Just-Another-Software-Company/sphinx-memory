@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""sphinx-memory MCP server — cross-session entity memory.
+"""JAAM MCP server — cross-session entity memory.
 
 Stdio JSON-RPC (protocol 2024-11-05). Talks directly to your sphinx
 PostgreSQL graph via the sphinx module (no HTTP hop). Register it in your

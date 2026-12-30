@@ -1,4 +1,4 @@
-# Installing sphinx-memory
+# Installing JAAM (Just Another Ai Memory)
 
 ## Prerequisites
 
@@ -18,7 +18,7 @@ per project).
 ## 1. Get the code
 
 Clone (or copy) this repository somewhere on the host that runs OpenCode,
-e.g. `~/src/sphinx-memory`. All commands below assume that checkout is your
+e.g. `~/src/jaam`. All commands below assume that checkout is your
 working directory.
 
 ## 2. Install the Python dependency
@@ -39,7 +39,7 @@ Pick **one** of these:
 
 **A. Let the applier create it (recommended).** Point `SPHINX_BASE_DSN` at
 any database you may connect to (commonly `postgres` on the same server),
-and `SPHINX_DSN` at the database you want sphinx-memory to use:
+and `SPHINX_DSN` at the database you want JAAM to use:
 
 ```sh
 export SPHINX_BASE_DSN="postgresql://USER:PASSWORD@localhost:5432/postgres"

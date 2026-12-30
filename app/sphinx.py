@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""sphinx-memory : cross-session entity memory (core library + CLI).
+"""JAAM (Just Another Ai Memory; internal codename sphinx) : cross-session entity memory (core library + CLI).
 
 Write path   : structured English sentences ("Alice is my wife", "app xyz
                depends on app 123") → parsed → sentence log + entity graph.

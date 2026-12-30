@@ -1,4 +1,4 @@
-# sphinx-memory — example sentences (SYNTHETIC data only)
+# JAAM (Just Another Ai Memory) — example sentences (SYNTHETIC data only)
 #
 # One sentence per line; '#' starts a comment.
 # Import with:  python3 app/sphinx.py record-batch examples/sentences.txt
@@ -10,7 +10,7 @@ Alice works at Acme Corp.
 Bob lives in Springfield.
 app billing depends on app auth
 app gateway built with nodejs
-the operator manages project sphinx-memory
+the operator manages project jaam
 the operator reports to Alice
 Alice is a member of concept platform-team
 

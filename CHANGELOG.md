@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.0] - 2026-12-30
+
+### Changed
+- Project renamed: the public-facing name is now **Just Another Ai Memory (JAAM)**. The internal codename remains **Sphinx** — code identifiers (modules, CLI scripts, `SPHINX_*` env vars, database name) keep the codename.
+- GitHub repository slug: `sphinx-memory` → `jaam` (`Just-Another-Software-Company/jaam`); all repository URLs updated.
+- pip/PyPI package name: `jaam`.
+
+### Added
+- PyPI publication planned for package `jaam`.
+
 ## [0.1.0] - 2026-12-29
 
 ### Added
@@ -40,4 +50,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   is set).
 - Documentation: `README.md`, `INSTALL.md`, `DESIGN.md`.
 
-[0.1.0]: https://github.com/Just-Another-Software-Company/sphinx-memory/releases/tag/v0.1.0
+[0.1.0]: https://github.com/Just-Another-Software-Company/jaam/releases/tag/v0.1.0
+[0.2.0]: https://github.com/Just-Another-Software-Company/jaam/releases/tag/v0.2.0

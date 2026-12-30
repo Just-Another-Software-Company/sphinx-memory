@@ -3,9 +3,9 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "sphinx-memory"
-version = "0.1.0"
-description = "Portable cross-session entity memory for AI agents — PostgreSQL entity graph, structured-English write path, OpenCode plugin + MCP server"
+name = "jaam"
+version = "0.2.0"
+description = "Just Another Ai Memory (JAAM) — portable cross-session entity memory for AI agents: PostgreSQL entity graph, structured-English write path, OpenCode plugin + MCP server"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
@@ -27,9 +27,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Just-Another-Software-Company/sphinx-memory"
-Repository = "https://github.com/Just-Another-Software-Company/sphinx-memory"
-Issues = "https://github.com/Just-Another-Software-Company/sphinx-memory/issues"
+Homepage = "https://github.com/Just-Another-Software-Company/jaam"
+Repository = "https://github.com/Just-Another-Software-Company/jaam"
+Issues = "https://github.com/Just-Another-Software-Company/jaam/issues"
 
 [project.scripts]
 sphinx = "app.sphinx:main"

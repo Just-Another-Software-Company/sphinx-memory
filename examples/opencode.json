@@ -9,7 +9,7 @@
         "type": "local",
         "command": [
           "python3",
-          "/absolute/path/to/sphinx-memory/app/mcp_server.py"
+          "/absolute/path/to/jaam/app/mcp_server.py"
         ],
         "environment": {
           "SPHINX_DSN": "postgresql://USER:PASSWORD@localhost:5432/sphinx",

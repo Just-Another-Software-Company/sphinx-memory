@@ -1,4 +1,4 @@
-// sphinx-memory — OpenCode plugin for the sphinx cross-session entity memory.
+// JAAM (Just Another Ai Memory) — OpenCode plugin for the cross-session entity memory.
 // V2 host API:
 //   ctx.session.hook("prompt",  (event) => ...)  — event { messageID, prompt:{text}, sessionID }
 //   ctx.session.hook("context", (event) => ...)  — event { messages: [...] } — inject by pushing

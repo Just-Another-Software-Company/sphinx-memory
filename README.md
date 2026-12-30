@@ -1,8 +1,10 @@
-# sphinx-memory
+# Just Another Ai Memory (JAAM)
+
+> **Public name:** Just Another Ai Memory (JAAM) · **Internal codename:** Sphinx — code identifiers (modules, CLI scripts, env vars, database name) keep the codename.
 
 **Portable cross-session entity memory for AI agents.**
 
-sphinx-memory lets an AI coding agent remember *things* — people, places,
+JAAM (Just Another Ai Memory) lets an AI coding agent remember *things* — people, places,
 organizations, projects, pets, preferences — across sessions. You tell it
 facts in structured English ("Alice works at Acme Corp.", "my child Alice is
 14"); it parses them into a typed entity graph in PostgreSQL and reads the

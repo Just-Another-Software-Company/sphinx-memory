@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""sphinx-memory capture gate — rule-gate conversational text into
+"""JAAM capture gate — rule-gate conversational text into
 structured-English candidate sentences (session tier), buffered per
 session and flushed at turn end. Called by the sphinx-memory OpenCode
 plugin. No LLM calls on the gate/record/flush path. The optional

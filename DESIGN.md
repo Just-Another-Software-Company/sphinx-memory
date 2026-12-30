@@ -1,6 +1,6 @@
-# sphinx-memory — Design
+# JAAM (Just Another Ai Memory) — Design
 
-This document describes how sphinx-memory works. It is written for people
+This document describes how JAAM works. It is written for people
 reading the code for the first time; the operational how-to lives in
 [INSTALL.md](INSTALL.md).
 
@@ -11,7 +11,7 @@ about the people, places, projects and preferences it worked with before.
 Re-explaining context is slow and error-prone, and dumping old transcripts
 into context is faster to implement but expensive and noisy.
 
-sphinx-memory is a middle path: a small, explicit **entity memory**. Facts
+JAAM is a middle path: a small, explicit **entity memory**. Facts
 are stated once, in structured English, stored in a typed graph, and read
 back compactly. The design goals:
 
