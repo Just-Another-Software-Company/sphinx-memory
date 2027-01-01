@@ -189,7 +189,7 @@ _OLLAMA_BASE = (os.environ.get("SPHINX_OLLAMA_URL")
                 or "http://127.0.0.1:11434").rstrip("/")
 OLLAMA_URL = (_OLLAMA_BASE + "/api/generate"
               if not _OLLAMA_BASE.endswith("/api/generate") else _OLLAMA_BASE)
-OLLAMA_MODEL = os.environ.get("SPHINX_OLLAMA_MODEL") or "qwen2.5-coder:3b"
+OLLAMA_MODEL = os.environ.get("SPHINX_OLLAMA_MODEL") or "glm-4.7-flash"
 SWEEP_MAX_CHARS = 18000   # raw-log rotation threshold (marathon safety)
 SWEEP_CHUNK = 6000
 CATCHUP_MIN_AGE_S = 900   # catch-up skips files touched in the last 15 min
@@ -459,7 +459,11 @@ def _ollama(prompt):
         data=json.dumps({"model": OLLAMA_MODEL, "prompt": prompt,
                          "stream": False,
                          "options": {"temperature": 0,
-                                     "num_predict": 200}}).encode("utf-8"),
+                                     "num_predict": 200,
+                                      # think:false — hybrid thinking models (e.g.
+                                      # glm-4.7-flash) burn the num_predict budget
+                                      # on thinking tokens without it.
+                                      "think": False}}).encode("utf-8"),
         headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=110) as resp:
         return json.loads(resp.read().decode("utf-8")).get("response", "")

@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+- Sweep LLM call now sends `"think": false` to Ollama: hybrid thinking models (e.g. `glm-4.7-flash`) otherwise spend the `num_predict` budget on thinking tokens and return no valid output.
+- Default sweep model changed `qwen2.5-coder:3b` → `glm-4.7-flash` (override with `SPHINX_OLLAMA_MODEL`).
+
 ## [0.2.0] - 2026-12-30
 
 ### Changed
