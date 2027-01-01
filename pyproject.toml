@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "jaam"
-version = "0.2.0"
+version = "0.2.1"
 description = "Just Another Ai Memory (JAAM) — portable cross-session entity memory for AI agents: PostgreSQL entity graph, structured-English write path, OpenCode plugin + MCP server"
 readme = "README.md"
 license = { text = "MIT" }
